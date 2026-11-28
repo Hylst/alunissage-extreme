@@ -588,12 +588,12 @@ const GameCanvas: React.FC<{
       {gameState==='playing'&&(
         <div className="absolute bottom-0 left-0 right-0 flex justify-between items-end p-4 md:hidden z-20 pointer-events-none">
           <div className="flex gap-3 pointer-events-auto">
-            <button className="w-[64px] h-[64px] rounded-full border-2 border-cyan-400/60 bg-cyan-400/15 text-cyan-300 text-2xl font-bold active:bg-cyan-400/35 flex items-center justify-center transition-colors"
+            <button aria-label="Tourner à gauche" title="Tourner à gauche" className="w-[64px] h-[64px] rounded-full border-2 border-cyan-400/60 bg-cyan-400/15 text-cyan-300 text-2xl font-bold active:bg-cyan-400/35 flex items-center justify-center transition-colors"
               onTouchStart={e=>{e.preventDefault();handleTouch(true,'left');}} onTouchEnd={()=>handleTouch(false,'left')} onMouseDown={()=>handleTouch(true,'left')} onMouseUp={()=>handleTouch(false,'left')} onMouseLeave={()=>handleTouch(false,'left')}>◀</button>
-            <button className="w-[64px] h-[64px] rounded-full border-2 border-cyan-400/60 bg-cyan-400/15 text-cyan-300 text-2xl font-bold active:bg-cyan-400/35 flex items-center justify-center transition-colors"
+            <button aria-label="Tourner à droite" title="Tourner à droite" className="w-[64px] h-[64px] rounded-full border-2 border-cyan-400/60 bg-cyan-400/15 text-cyan-300 text-2xl font-bold active:bg-cyan-400/35 flex items-center justify-center transition-colors"
               onTouchStart={e=>{e.preventDefault();handleTouch(true,'right');}} onTouchEnd={()=>handleTouch(false,'right')} onMouseDown={()=>handleTouch(true,'right')} onMouseUp={()=>handleTouch(false,'right')} onMouseLeave={()=>handleTouch(false,'right')}>▶</button>
           </div>
-          <button className="w-[80px] h-[80px] rounded-full border-2 border-orange-400/60 bg-orange-400/15 text-orange-300 text-xl font-bold active:bg-orange-400/35 flex items-center justify-center pointer-events-auto transition-colors"
+          <button aria-label="Propulser" title="Propulser" className="w-[80px] h-[80px] rounded-full border-2 border-orange-400/60 bg-orange-400/15 text-orange-300 text-xl font-bold active:bg-orange-400/35 flex items-center justify-center pointer-events-auto transition-colors"
             onTouchStart={e=>{e.preventDefault();handleTouch(true,'thrust');}} onTouchEnd={()=>handleTouch(false,'thrust')} onMouseDown={()=>handleTouch(true,'thrust')} onMouseUp={()=>handleTouch(false,'thrust')} onMouseLeave={()=>handleTouch(false,'thrust')}>▲</button>
         </div>
       )}
