@@ -42,7 +42,7 @@ const App: React.FC = () => {
     <div className="w-screen h-screen overflow-hidden bg-black relative select-none">
       <GameCanvas gameState={gameState} onStateChange={setGameState} stats={stats} onStatsUpdate={handleStatsUpdate} mode={mode} />
 
-      <button onClick={toggleFullscreen} title="Plein écran"
+      <button onClick={toggleFullscreen} title="Plein écran" aria-label={fullscreen ? 'Quitter le plein écran' : 'Plein écran'}
         className="absolute top-2 left-2 z-30 w-8 h-8 rounded-full border border-cyan-400/30 bg-black/50 text-cyan-300 text-xs flex items-center justify-center hover:bg-cyan-400/20 transition-colors">
         {fullscreen ? '⊡' : '⛶'}
       </button>
